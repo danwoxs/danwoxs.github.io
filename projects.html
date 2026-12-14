@@ -1,0 +1,632 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Selected projects by Woko Dan-Eleberi."
+    />
+    <title>Projects — Woko Dan-Eleberi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="tailwind.config.js"></script>
+    <link rel="stylesheet" href="projects.css" />
+    <script src="main.js" defer></script>
+    <script src="projects.js" defer></script>
+  </head>
+  <body
+    class="min-h-screen bg-neutral-900 font-sans text-neutral-200 antialiased selection:bg-azure-blue selection:text-neutral-100"
+  >
+    <header class="border-b border-neutral-800 bg-neutral-900">
+      <nav
+        aria-label="Primary navigation"
+        class="mx-auto flex max-w-6xl items-center justify-between px-5 py-5 sm:px-8"
+      >
+        <a
+          href="index.html"
+          class="inline-block text-lg font-extrabold tracking-tight text-neutral-100 transition-transform duration-300 ease-out hover:scale-110 hover:-rotate-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azure-blue focus-visible:scale-110 focus-visible:-rotate-3 motion-reduce:transition-none motion-reduce:hover:transform-none motion-reduce:focus-visible:transform-none"
+          aria-label="Woko Dan-Eleberi home"
+        >
+          WDE<span class="text-azure-blue">.</span>
+        </a>
+        <div class="flex items-center gap-5 text-sm font-semibold sm:gap-8">
+          <a
+            href="index.html"
+            class="text-neutral-300 transition-colors hover:text-azure-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azure-blue"
+            >Home</a
+          >
+          <a
+            href="resume.html"
+            class="text-neutral-300 transition-colors hover:text-azure-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azure-blue"
+            >Resume</a
+          >
+          <a
+            href="projects.html"
+            aria-current="page"
+            class="text-azure-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azure-blue"
+            >Projects</a
+          >
+          <button
+            type="button"
+            data-open-contact
+            aria-haspopup="dialog"
+            aria-controls="contact-modal"
+            class="rounded-lg bg-azure-blue px-4 py-2 text-xs font-bold uppercase tracking-wider text-neutral-100 transition-colors hover:bg-smart-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-100 sm:px-5"
+            >Contact</button
+          >
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section
+        aria-labelledby="projects-heading"
+        class="border-b border-neutral-800 bg-neutral-800/45"
+      >
+        <div class="mx-auto max-w-6xl px-5 py-16 sm:px-8 sm:py-20">
+          <h1
+            id="projects-heading"
+            class="mt-3 text-4xl font-extrabold tracking-tight text-neutral-100 sm:text-5xl"
+          >
+            Projects
+          </h1>
+          <p class="mt-5 max-w-2xl text-sm leading-7 text-neutral-300 sm:text-base">
+            View selected projects below. More information can be found on
+            <a
+              href="https://drive.google.com/drive/folders/1R1-h4EMlpLEy1f0q8D3fcLoVTfezKNUn?usp=sharing"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="font-semibold text-azure-blue underline decoration-azure-blue/50 underline-offset-4 hover:text-neutral-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azure-blue"
+              >My Portfolio</a
+            >.
+          </p>
+        </div>
+      </section>
+
+      <section
+        aria-label="Selected projects"
+        class="mx-auto max-w-6xl px-5 py-12 sm:px-8 sm:py-16"
+      >
+        <div class="grid gap-5 md:grid-cols-2">
+          <article
+            data-flip-card
+            class="project-flip overflow-hidden rounded-2xl border border-neutral-700 bg-neutral-800/50"
+          >
+            <div class="project-flip__scene">
+              <div
+                class="project-flip__face project-flip__face--front"
+                data-card-front
+                aria-hidden="false"
+              >
+                <img
+                  src="images/Mars_Rescue_1to1.jpg"
+                  srcset="images/Mars_Rescue_3to2.jpg 2x"
+                  alt="Mars Wildlife Rescue website redesign homepage"
+                  class="aspect-square w-full object-cover object-top"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="p-6 sm:p-8">
+                  <div
+                    aria-hidden="true"
+                    class="mb-6 h-1 w-14 rounded-full bg-azure-blue"
+                  ></div>
+                  <h2 class="text-xl font-bold text-neutral-100 sm:text-2xl">
+                    Mars Wildlife Rescue Website Redesign
+                  </h2>
+                </div>
+              </div>
+              <div
+                class="project-flip__face project-flip__face--back"
+                data-card-back
+                aria-hidden="true"
+                inert
+              >
+                <div class="p-6 sm:p-8">
+                  <p
+                    class="text-xs font-bold uppercase tracking-[0.2em] text-azure-blue"
+                  >
+                    Project overview
+                  </p>
+                  <h2 class="mt-3 text-xl font-bold text-neutral-100 sm:text-2xl">
+                    Mars Wildlife Rescue Website Redesign
+                  </h2>
+                  <p class="mt-4 text-sm leading-7 text-neutral-300">
+                    This web redesign project served as a practical, guided
+                    exercise to refine my front-end development and UI/UX design
+                    skills, specifically focusing on advanced HTML structure,
+                    clean CSS styling, and responsive prototyping. The primary
+                    objective was to create an intuitive digital interface that
+                    balances critical wildlife emergency resources with
+                    community engagement and visitor education.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="px-6 pb-6 sm:px-8 sm:pb-8">
+              <button
+                type="button"
+                data-card-flip
+                class="inline-flex min-h-11 items-center rounded-lg border border-neutral-600 px-4 py-2 text-sm font-semibold text-azure-blue transition-colors hover:border-azure-blue hover:text-neutral-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azure-blue"
+              >
+                Show details
+              </button>
+            </div>
+          </article>
+          <article
+            data-flip-card
+            class="project-flip overflow-hidden rounded-2xl border border-neutral-700 bg-neutral-800/50"
+          >
+            <div class="project-flip__scene">
+              <div
+                class="project-flip__face project-flip__face--front"
+                data-card-front
+                aria-hidden="false"
+              >
+                <img
+                  src="images/Impact_In_Motion_1to1.jpg"
+                  alt="Impact In Motion platform interface"
+                  class="aspect-square w-full object-cover"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="p-6 sm:p-8">
+                  <div
+                    aria-hidden="true"
+                    class="mb-6 h-1 w-14 rounded-full bg-azure-blue"
+                  ></div>
+                  <h2 class="text-xl font-bold text-neutral-100 sm:text-2xl">
+                    Impact In Motion
+                  </h2>
+                </div>
+              </div>
+              <div
+                class="project-flip__face project-flip__face--back"
+                data-card-back
+                aria-hidden="true"
+                inert
+              >
+                <div class="p-6 sm:p-8">
+                  <p
+                    class="text-xs font-bold uppercase tracking-[0.2em] text-azure-blue"
+                  >
+                    Project overview
+                  </p>
+                  <h2 class="mt-3 text-xl font-bold text-neutral-100 sm:text-2xl">
+                    Impact In Motion
+                  </h2>
+                  <p class="mt-4 text-sm leading-7 text-neutral-300">
+                    Impact In Motion is a ServiceNow solution built for agencies
+                    and non-profits, the platform optimizes the end-to-end
+                    lifecycle of arrival kits from donor offerings to automated
+                    matching, fulfillment and impact tracking. My Role on this
+                    project was Workflow and Automation Developer.
+                  </p>
+                  <a
+                    href="https://drive.google.com/file/d/1x-DHsqepJ-KKhk5RuQ8QziDrATf_iK0i/view?usp=sharing"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="mt-6 inline-flex min-h-11 items-center rounded-lg border border-neutral-600 px-4 py-2 text-sm font-semibold text-azure-blue transition-colors hover:border-azure-blue hover:text-neutral-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azure-blue"
+                    >Product Demo <span class="ml-2" aria-hidden="true">&rarr;</span></a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="px-6 pb-6 sm:px-8 sm:pb-8">
+              <button
+                type="button"
+                data-card-flip
+                class="inline-flex min-h-11 items-center rounded-lg border border-neutral-600 px-4 py-2 text-sm font-semibold text-azure-blue transition-colors hover:border-azure-blue hover:text-neutral-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azure-blue"
+              >
+                Show details
+              </button>
+            </div>
+          </article>
+          <article
+            data-flip-card
+            class="project-flip overflow-hidden rounded-2xl border border-neutral-700 bg-neutral-800/50"
+          >
+            <div class="project-flip__scene">
+              <div
+                class="project-flip__face project-flip__face--front"
+                data-card-front
+                aria-hidden="false"
+              >
+                <img
+                  src="images/Together_In_Tech_1to1.jpg"
+                  srcset="images/Together_In_Tech-3to2.jpg 2x"
+                  alt="TogetherInTech app prototype homepage"
+                  class="aspect-square w-full object-cover"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="p-6 sm:p-8">
+                  <div
+                    aria-hidden="true"
+                    class="mb-6 h-1 w-14 rounded-full bg-azure-blue"
+                  ></div>
+                  <h2 class="text-xl font-bold text-neutral-100 sm:text-2xl">
+                    TogetherInTech
+                  </h2>
+                </div>
+              </div>
+              <div
+                class="project-flip__face project-flip__face--back"
+                data-card-back
+                aria-hidden="true"
+                inert
+              >
+                <div class="p-6 sm:p-8">
+                  <p
+                    class="text-xs font-bold uppercase tracking-[0.2em] text-azure-blue"
+                  >
+                    Project overview
+                  </p>
+                  <h2 class="mt-3 text-xl font-bold text-neutral-100 sm:text-2xl">
+                    TogetherInTech
+                  </h2>
+                  <p class="mt-4 text-sm leading-7 text-neutral-300">
+                    TogetherInTech is an inclusive mentoring app connecting
+                    professionals from diverse backgrounds in the tech industry.
+                    It matches mentors and mentees based on shared goals,
+                    experiences, and challenges, focusing on underrepresented
+                    groups such as women, people of colour, LGBTQ+ individuals,
+                    and those with disabilities. TogetherInTech seeks to
+                    facilitate SDG 5: Gender Equality and Inclusivity.
+                  </p>
+                  <a
+                    href="https://www.figma.com/proto/aFkduoyavis0taOICmtVWj/TogetherInTech_Project-Figma?node-id=327-2&amp;t=U5tsSkovDF2etDiu-1"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="mt-6 inline-flex min-h-11 items-center rounded-lg border border-neutral-600 px-4 py-2 text-sm font-semibold text-azure-blue transition-colors hover:border-azure-blue hover:text-neutral-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azure-blue"
+                    >Project Prototype <span class="ml-2" aria-hidden="true">&rarr;</span></a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="px-6 pb-6 sm:px-8 sm:pb-8">
+              <button
+                type="button"
+                data-card-flip
+                class="inline-flex min-h-11 items-center rounded-lg border border-neutral-600 px-4 py-2 text-sm font-semibold text-azure-blue transition-colors hover:border-azure-blue hover:text-neutral-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azure-blue"
+              >
+                Show details
+              </button>
+            </div>
+          </article>
+          <article
+            data-flip-card
+            class="project-flip overflow-hidden rounded-2xl border border-neutral-700 bg-neutral-800/50"
+          >
+            <div class="project-flip__scene">
+              <div
+                class="project-flip__face project-flip__face--front"
+                data-card-front
+                aria-hidden="false"
+              >
+                <img
+                  src="images/Nancha_Dolls_1to1.jpg"
+                  alt="Nancha Dolls branding"
+                  class="aspect-square w-full object-cover"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="p-6 sm:p-8">
+                  <div
+                    aria-hidden="true"
+                    class="mb-6 h-1 w-14 rounded-full bg-azure-blue"
+                  ></div>
+                  <h2 class="text-xl font-bold text-neutral-100 sm:text-2xl">
+                    Nancha Dolls branding
+                  </h2>
+                </div>
+              </div>
+              <div
+                class="project-flip__face project-flip__face--back"
+                data-card-back
+                aria-hidden="true"
+                inert
+              >
+                <div class="p-6 sm:p-8">
+                  <p
+                    class="text-xs font-bold uppercase tracking-[0.2em] text-azure-blue"
+                  >
+                    Project overview
+                  </p>
+                  <h2 class="mt-3 text-xl font-bold text-neutral-100 sm:text-2xl">
+                    Nancha Dolls branding
+                  </h2>
+                  <p class="mt-4 text-sm leading-7 text-neutral-300">
+                    This project introduced the branding identity for "Nancha,"
+                    a brand centered on African kids' dolls. The scope of work
+                    encompassed logo design alongside brand identity
+                    development for stationery and product packaging. The
+                    central logo feature depicts an adorable brown-skinned doll
+                    with beautifully styled coiled hair and a vibrant, patterned
+                    headwrap, grounding the brand identity in African culture
+                    and providing a cohesive, culturally relevant aesthetic
+                    across all brand materials.
+                  </p>
+                  <a
+                    href="https://www.figma.com/files/folder/446150273"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="mt-6 inline-flex min-h-11 items-center rounded-lg border border-neutral-600 px-4 py-2 text-sm font-semibold text-azure-blue transition-colors hover:border-azure-blue hover:text-neutral-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azure-blue"
+                    >Portfolio <span class="ml-2" aria-hidden="true">&rarr;</span></a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="px-6 pb-6 sm:px-8 sm:pb-8">
+              <button
+                type="button"
+                data-card-flip
+                class="inline-flex min-h-11 items-center rounded-lg border border-neutral-600 px-4 py-2 text-sm font-semibold text-azure-blue transition-colors hover:border-azure-blue hover:text-neutral-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azure-blue"
+              >
+                Show details
+              </button>
+            </div>
+          </article>
+          <article
+            data-flip-card
+            class="project-flip overflow-hidden rounded-2xl border border-neutral-700 bg-neutral-800/50"
+          >
+            <div class="project-flip__scene">
+              <div
+                class="project-flip__face project-flip__face--front"
+                data-card-front
+                aria-hidden="false"
+              >
+                <img
+                  src="images/animation-sample.jpg"
+                  alt="Sample animation shapes"
+                  class="aspect-square w-full object-cover"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="p-6 sm:p-8">
+                  <div
+                    aria-hidden="true"
+                    class="mb-6 h-1 w-14 rounded-full bg-azure-blue"
+                  ></div>
+                  <h2 class="text-xl font-bold text-neutral-100 sm:text-2xl">
+                    CSS Animations
+                  </h2>
+                </div>
+              </div>
+              <div
+                class="project-flip__face project-flip__face--back"
+                data-card-back
+                aria-hidden="true"
+                inert
+              >
+                <div class="p-6 sm:p-8">
+                  <p
+                    class="text-xs font-bold uppercase tracking-[0.2em] text-azure-blue"
+                  >
+                    Project overview
+                  </p>
+                  <h2 class="mt-3 text-xl font-bold text-neutral-100 sm:text-2xl">
+                    CSS Animations
+                  </h2>
+                  <p class="mt-4 text-sm leading-7 text-neutral-300">
+                    Three stacked shapes rotate and scale while switching
+                    between the screen, multiply and difference blend modes,
+                    creating new colours where they overlap.
+                  </p>
+                  <a
+                    href="animations.html"
+                    class="mt-6 inline-flex min-h-11 items-center rounded-lg border border-neutral-600 px-4 py-2 text-sm font-semibold text-azure-blue transition-colors hover:border-azure-blue hover:text-neutral-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azure-blue"
+                    >View CSS Animations <span class="ml-2" aria-hidden="true">&rarr;</span></a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="px-6 pb-6 sm:px-8 sm:pb-8">
+              <button
+                type="button"
+                data-card-flip
+                class="inline-flex min-h-11 items-center rounded-lg border border-neutral-600 px-4 py-2 text-sm font-semibold text-azure-blue transition-colors hover:border-azure-blue hover:text-neutral-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azure-blue"
+              >
+                Show details
+              </button>
+            </div>
+          </article>
+          <article
+            data-flip-card
+            class="project-flip overflow-hidden rounded-2xl border border-neutral-700 bg-neutral-800/50"
+          >
+            <div class="project-flip__scene">
+              <div
+                class="project-flip__face project-flip__face--front"
+                data-card-front
+                aria-hidden="false"
+              >
+                <img
+                  src="images/Book.svg"
+                  alt="Outline of a book"
+                  class="aspect-square w-full bg-neutral-800 p-8 object-contain"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="p-6 sm:p-8">
+                  <div
+                    aria-hidden="true"
+                    class="mb-6 h-1 w-14 rounded-full bg-azure-blue"
+                  ></div>
+                  <h2 class="text-xl font-bold text-neutral-100 sm:text-2xl">
+                    SVG Animations
+                  </h2>
+                </div>
+              </div>
+              <div
+                class="project-flip__face project-flip__face--back"
+                data-card-back
+                aria-hidden="true"
+                inert
+              >
+                <div class="p-6 sm:p-8">
+                  <p
+                    class="text-xs font-bold uppercase tracking-[0.2em] text-azure-blue"
+                  >
+                    Project overview
+                  </p>
+                  <h2 class="mt-3 text-xl font-bold text-neutral-100 sm:text-2xl">
+                    SVG Animations
+                  </h2>
+                  <p class="mt-4 text-sm leading-7 text-neutral-300">
+                    I created these illustrations during my Digital Graphics
+                    course in Fall 2025, then animated with CSS.
+                  </p>
+                  <a
+                    href="svg-animation.html"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="mt-6 inline-flex min-h-11 items-center rounded-lg border border-neutral-600 px-4 py-2 text-sm font-semibold text-azure-blue transition-colors hover:border-azure-blue hover:text-neutral-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azure-blue"
+                    >View SVG animations <span class="ml-2" aria-hidden="true">&rarr;</span></a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="px-6 pb-6 sm:px-8 sm:pb-8">
+              <button
+                type="button"
+                data-card-flip
+                class="inline-flex min-h-11 items-center rounded-lg border border-neutral-600 px-4 py-2 text-sm font-semibold text-azure-blue transition-colors hover:border-azure-blue hover:text-neutral-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azure-blue"
+              >
+                Show details
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer
+      class="border-t border-neutral-800 px-4 py-6 text-center text-xs text-neutral-400"
+    >
+      <p>
+        &copy; 2026 by Woko Dan-Eleberi |
+        <a
+          href="mailto:w.daneleberi@gmail.com"
+          class="underline decoration-neutral-700 underline-offset-4 hover:text-azure-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azure-blue"
+          >w.daneleberi@gmail.com</a
+        >
+      </p>
+      <div class="mt-3 flex justify-center gap-5">
+        <a
+          href="https://www.youtube.com/@WokoDan"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azure-blue"
+        >
+          <img
+            src="images/icon-logo-youtube.png"
+            alt="My YouTube channel"
+            class="h-6 w-6"
+            loading="lazy"
+            decoding="async"
+          />
+        </a>
+        <a
+          href="https://www.linkedin.com/in/woko-dan-eleberi/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azure-blue"
+        >
+          <img
+            src="images/icon-logo-linkedin.png"
+            alt="My LinkedIn profile"
+            class="h-6 w-6"
+            loading="lazy"
+            decoding="async"
+          />
+        </a>
+      </div>
+    </footer>
+    <dialog
+      id="contact-modal"
+      aria-modal="true"
+      aria-labelledby="contact-modal-title"
+      class="fixed inset-0 m-auto max-h-[calc(100vh-2rem)] w-[calc(100%-2rem)] max-w-2xl overflow-y-auto rounded-2xl border border-neutral-300 bg-neutral-100 p-0 text-neutral-800 shadow-2xl backdrop:bg-neutral-900/80 backdrop:backdrop-blur-sm"
+    >
+      <div class="relative p-6 sm:p-8">
+        <button
+          type="button"
+          data-close-modal
+          aria-label="Close contact dialog"
+          autofocus
+          class="absolute right-4 top-4 inline-flex h-10 w-10 items-center justify-center rounded-lg text-neutral-600 transition-colors hover:bg-neutral-200 hover:text-neutral-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tech-blue"
+        >
+          <svg
+            class="w-5 h-5"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M6 18L18 6M6 6l12 12"
+            />
+          </svg>
+        </button>
+        <div class="grid gap-6 sm:grid-cols-[auto_1fr] sm:items-start">
+          <img
+            src="images/woko-dan-eleberi-portrait.jpg"
+            alt="Portrait of Woko Dan-Eleberi"
+            class="mx-auto h-24 w-24 rounded-full object-cover object-center ring-4 ring-neutral-300 sm:mx-0"
+          />
+          <div class="pr-10 sm:pr-12">
+            <h2
+              id="contact-modal-title"
+              class="text-2xl font-bold text-neutral-900 sm:text-3xl"
+            >
+              Let's Connect!
+            </h2>
+          </div>
+        </div>
+        <div class="mt-7 border-t border-neutral-300 pt-6">
+          <p class="text-sm text-neutral-600">
+            Get in touch by email or call me up.
+          </p>
+          <address class="mt-4 grid gap-3 not-italic sm:grid-cols-2">
+            <a
+              href="mailto:w.daneleberi@gmail.com"
+              class="rounded-xl border border-neutral-300 bg-neutral-200 p-4 transition-colors hover:border-tech-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tech-blue"
+            >
+              <span
+                class="block text-xs font-semibold uppercase tracking-wider text-neutral-600"
+                >Email</span
+              >
+              <span
+                class="mt-1 block break-all text-sm font-semibold text-neutral-900"
+                >w.daneleberi@gmail.com</span
+              >
+            </a>
+            <a
+              href="tel:+12502286086"
+              class="rounded-xl border border-neutral-300 bg-neutral-200 p-4 transition-colors hover:border-tech-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tech-blue"
+            >
+              <span
+                class="block text-xs font-semibold uppercase tracking-wider text-neutral-600"
+                >Phone</span
+              >
+              <span class="mt-1 block text-sm font-semibold text-neutral-900"
+                >(250) 228-6086</span
+              >
+            </a>
+          </address>
+        </div>
+      </div>
+    </dialog>
+  </body>
+</html>

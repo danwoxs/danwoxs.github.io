@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="SVG animations by Woko Dan-Eleberi."
+    />
+    <title>SVG Animations — Woko Dan-Eleberi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="tailwind.config.js"></script>
+    <script src="main.js" defer></script>
+    <link rel="stylesheet" href="svg-animation.css" />
+  </head>
+  <body
+    class="min-h-screen bg-neutral-900 font-sans text-neutral-200 antialiased selection:bg-azure-blue selection:text-neutral-100"
+  >
+    <header class="border-b border-neutral-800 bg-neutral-900">
+      <nav
+        aria-label="Primary navigation"
+        class="mx-auto flex max-w-6xl items-center justify-between px-5 py-5 sm:px-8"
+      >
+        <a
+          href="index.html"
+          class="inline-block text-lg font-extrabold tracking-tight text-neutral-100 transition-transform duration-300 ease-out hover:scale-110 hover:-rotate-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azure-blue focus-visible:scale-110 focus-visible:-rotate-3 motion-reduce:transition-none motion-reduce:hover:transform-none motion-reduce:focus-visible:transform-none"
+          aria-label="Woko Dan-Eleberi home"
+        >
+          WDE<span class="text-azure-blue">.</span>
+        </a>
+        <div class="flex items-center gap-5 text-sm font-semibold sm:gap-8">
+          <a
+            href="index.html"
+            class="text-neutral-300 transition-colors hover:text-azure-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azure-blue"
+            >Home</a
+          >
+          <a
+            href="resume.html"
+            class="text-neutral-300 transition-colors hover:text-azure-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azure-blue"
+            >Resume</a
+          >
+          <a
+            href="projects.html"
+            class="text-neutral-300 transition-colors hover:text-azure-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azure-blue"
+            >Projects</a
+          >
+          <button
+            type="button"
+            data-open-contact
+            aria-haspopup="dialog"
+            aria-controls="contact-modal"
+            class="rounded-lg bg-azure-blue px-4 py-2 text-xs font-bold uppercase tracking-wider text-neutral-100 transition-colors hover:bg-smart-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-100 sm:px-5"
+            >Contact</button
+          >
+        </div>
+      </nav>
+    </header>
+
+    <main class="mx-auto max-w-6xl px-5 py-12 sm:px-8 sm:py-16">
+      <header class="mb-10 border-b border-neutral-800 pb-8">
+        <p class="text-xs font-bold uppercase tracking-[0.2em] text-azure-blue">
+          Woko Dan-Eleberi
+        </p>
+        <h1
+          class="mt-3 text-4xl font-extrabold tracking-tight text-neutral-100 sm:text-5xl"
+        >
+          SVG Animations
+        </h1>
+      </header>
+
+      <div class="grid gap-6 lg:grid-cols-2">
+        <section
+          class="rounded-2xl border border-neutral-700 bg-neutral-800/50 p-5 sm:p-7 lg:col-span-2"
+          aria-labelledby="svg-project-title"
+        >
+          <div
+            class="grid items-center gap-5 lg:grid-cols-[0.7fr_1.3fr] lg:gap-8"
+          >
+            <div>
+              <h2
+                id="svg-project-title"
+                class="mt-2 text-2xl font-extrabold text-neutral-100 sm:text-3xl"
+              >
+                SVG Animation
+              </h2>
+              <p class="mt-3 text-sm leading-7 text-neutral-300">
+                The truck’s outline cycles as its wheels spin with animated
+                wind streaks trail behind it.
+              </p>
+            </div>
+            <div
+              class="grid place-items-center overflow-hidden rounded-xl border border-neutral-700 bg-neutral-100 p-3 sm:p-5"
+            >
+              <div class="truck-stage">
+                <img
+                  class="truck-asset"
+                  src="images/Truck.svg"
+                  alt="A blue delivery truck with three wheels, a cab window, and a glowing headlight"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <svg
+                  class="truck-overlay"
+                  viewBox="0 0 600 450"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path class="truck-overlay__streak" d="M 22 188 H 84" />
+                  <path class="truck-overlay__streak" d="M 8 207 H 76" />
+                  <path class="truck-overlay__streak" d="M 30 226 H 88" />
+                </svg>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section
+          class="rounded-2xl border border-neutral-700 bg-neutral-800/50 p-5 sm:p-7"
+          aria-labelledby="artwork-project-title"
+        >
+          <h2
+            id="artwork-project-title"
+            class="text-2xl font-extrabold text-neutral-100"
+          >
+            Character in Motion
+          </h2>
+          <p class="mt-3 text-sm leading-7 text-neutral-300">
+            The artwork animates on its own paths: its star draws in, its
+            flourishes sway, and its eyes blink.
+          </p>
+          <div
+            class="mt-5 grid min-h-64 place-items-center overflow-hidden rounded-xl border border-neutral-700 bg-neutral-100 p-4 sm:p-6"
+          >
+            <img
+              class="artwork-asset block h-auto w-full max-w-[40rem]"
+              src="images/artwork.svg"
+              alt="A hand-drawn cartoon character with a star badge, expressive eyes, and a wide smile"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+        </section>
+
+        <section
+          class="rounded-2xl border border-neutral-700 bg-neutral-800/50 p-5 sm:p-7"
+          aria-labelledby="book-project-title"
+        >
+          <h2
+            id="book-project-title"
+            class="text-2xl font-extrabold text-neutral-100"
+          >
+            Ink in Motion
+          </h2>
+          <p class="mt-3 text-sm leading-7 text-neutral-300">
+            Hover over the book to trace its outline and lift its pages; the
+            animation pauses when you move away.
+          </p>
+          <div
+            class="mt-5 grid min-h-64 place-items-center overflow-hidden rounded-xl border border-neutral-700 bg-neutral-100 p-4 sm:p-6"
+          >
+            <object
+              class="book-asset block h-auto w-full max-w-[40rem]"
+              data="images/Book.svg"
+              type="image/svg+xml"
+              role="img"
+              aria-label="Open book with a quill resting diagonally across its pages. Hover to animate."
+            >
+              An open book with a quill resting diagonally across its pages.
+            </object>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer
+      class="border-t border-neutral-800 px-4 py-6 text-center text-xs text-neutral-400"
+    >
+      <p>
+        &copy; 2026 by Woko Dan-Eleberi |
+        <a
+          href="mailto:w.daneleberi@gmail.com"
+          class="underline decoration-neutral-700 underline-offset-4 hover:text-azure-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azure-blue"
+          >w.daneleberi@gmail.com</a
+        >
+      </p>
+      <div class="mt-3 flex justify-center gap-5">
+        <a
+          href="https://www.youtube.com/@WokoDan"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azure-blue"
+        >
+          <img
+            src="images/icon-logo-youtube.png"
+            alt="My YouTube channel"
+            class="h-6 w-6"
+            loading="lazy"
+            decoding="async"
+          />
+        </a>
+        <a
+          href="https://www.linkedin.com/in/woko-dan-eleberi/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azure-blue"
+        >
+          <img
+            src="images/icon-logo-linkedin.png"
+            alt="My LinkedIn profile"
+            class="h-6 w-6"
+            loading="lazy"
+            decoding="async"
+          />
+        </a>
+      </div>
+    </footer>
+    <dialog
+      id="contact-modal"
+      aria-modal="true"
+      aria-labelledby="contact-modal-title"
+      class="fixed inset-0 m-auto max-h-[calc(100vh-2rem)] w-[calc(100%-2rem)] max-w-2xl overflow-y-auto rounded-2xl border border-neutral-300 bg-neutral-100 p-0 text-neutral-800 shadow-2xl backdrop:bg-neutral-900/80 backdrop:backdrop-blur-sm"
+    >
+      <div class="relative p-6 sm:p-8">
+        <button
+          type="button"
+          data-close-modal
+          aria-label="Close contact dialog"
+          autofocus
+          class="absolute right-4 top-4 inline-flex h-10 w-10 items-center justify-center rounded-lg text-neutral-600 transition-colors hover:bg-neutral-200 hover:text-neutral-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tech-blue"
+        >
+          <svg
+            class="w-5 h-5"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M6 18L18 6M6 6l12 12"
+            />
+          </svg>
+        </button>
+        <div class="grid gap-6 sm:grid-cols-[auto_1fr] sm:items-start">
+          <img
+            src="images/woko-dan-eleberi-portrait.jpg"
+            alt="Portrait of Woko Dan-Eleberi"
+            class="mx-auto h-24 w-24 rounded-full object-cover object-center ring-4 ring-neutral-300 sm:mx-0"
+          />
+          <div class="pr-10 sm:pr-12">
+            <h2
+              id="contact-modal-title"
+              class="text-2xl font-bold text-neutral-900 sm:text-3xl"
+            >
+              Let's Connect!
+            </h2>
+          </div>
+        </div>
+        <div class="mt-7 border-t border-neutral-300 pt-6">
+          <p class="text-sm text-neutral-600">
+            Get in touch by email or call me up.
+          </p>
+          <address class="mt-4 grid gap-3 not-italic sm:grid-cols-2">
+            <a
+              href="mailto:w.daneleberi@gmail.com"
+              class="rounded-xl border border-neutral-300 bg-neutral-200 p-4 transition-colors hover:border-tech-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tech-blue"
+            >
+              <span
+                class="block text-xs font-semibold uppercase tracking-wider text-neutral-600"
+                >Email</span
+              >
+              <span
+                class="mt-1 block break-all text-sm font-semibold text-neutral-900"
+                >w.daneleberi@gmail.com</span
+              >
+            </a>
+            <a
+              href="tel:+12502286086"
+              class="rounded-xl border border-neutral-300 bg-neutral-200 p-4 transition-colors hover:border-tech-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tech-blue"
+            >
+              <span
+                class="block text-xs font-semibold uppercase tracking-wider text-neutral-600"
+                >Phone</span
+              >
+              <span class="mt-1 block text-sm font-semibold text-neutral-900"
+                >(250) 228-6086</span
+              >
+            </a>
+          </address>
+        </div>
+      </div>
+    </dialog>
+  </body>
+</html>
